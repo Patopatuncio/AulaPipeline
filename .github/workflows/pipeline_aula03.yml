@@ -1,4 +1,4 @@
-name: Pipeline aula 02 - multiplicacao
+name: Pipeline aula 03 - demo
 
 on:
   push:

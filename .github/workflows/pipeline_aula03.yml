@@ -3,8 +3,10 @@ name: Pipeline aula 03 - demo
 on:
   push:
     branches:
+      - dev
+  pull_request:
+    branches:
       - main
-
 jobs:
   build:
     runs-on: ubuntu-latest
